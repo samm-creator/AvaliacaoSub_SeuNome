@@ -1,0 +1,85 @@
+#formContato {
+  max-width: 450px;
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #eeeeee;
+  border-radius: 8px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+#formContato label,
+#formContato input,
+#formContato select,
+#formContato textarea,
+#formContato button {
+  display: block;
+  width: 100%;
+}
+
+#formContato label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#formContato input,
+#formContato select,
+#formContato textarea {
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #888888;
+  border-radius: 5px;
+  font: inherit;
+}
+
+#formContato input:focus,
+#formContato select:focus,
+#formContato textarea:focus {
+  outline: none;
+  border-color: #e6b325;
+  box-shadow: 0 0 0 3px rgba(230, 179, 37, 0.25);
+}
+
+#formContato textarea {
+  resize: vertical;
+}
+
+#novidades,
+label[for="novidades"] {
+  display: inline;
+  width: auto;
+}
+
+#formContato button,
+#confirmacao button {
+  margin-top: 16px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #303030;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#formContato button:hover,
+#confirmacao button:hover {
+  background-color: #e6b325;
+  color: #303030;
+}
+
+#confirmacao {
+  max-width: 450px;
+  margin-top: 20px;
+  padding: 18px;
+  background-color: #fff8df;
+  border-left: 6px solid #e6b325;
+  border-radius: 8px;
+}
+
+#confirmacao h3 {
+  margin-bottom: 10px;
+}
+
+#confirmacao p {
+  margin-bottom: 6px;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Portal Atualiza</title>
+  <link rel="stylesheet" href="../estilos/layout.css">
+  <link rel="stylesheet" href="../estilos/contato.css">
+</head>
+<body>
+  <header>
+    <div>
+      <img src="../midias/logotipo.png" alt="Logotipo do Portal Atualiza">
+      <h1>Contato</h1>
+    </div>
+  </header>
+
+  <nav aria-label="Menu principal">
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+
+  <div>
+    <aside>
+      <h2>Atendimento</h2>
+      <ul>
+        <li><a href="#formContato">Enviar mensagem</a></li>
+        <li><a href="../index.html">Voltar para a home</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <article>
+        <h2>Fale com o Portal Atualiza</h2>
+
+        <section>
+          <h3>Canais de contato</h3>
+          <p>Email: contato@portalatualiza.com</p>
+          <p>Telefone: (11) 99999-9999</p>
+        </section>
+
+        <section>
+          <h3>Mensagem</h3>
+          <p>
+            Envie seus dados e sua mensagem pelo formulário abaixo.
+          </p>
+        </section>
+
+        <section>
+          <h3>CONTATE-NOS:</h3>
+
+          <form id="formContato">
+            <label for="nome">Nome *</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone">
+
+            <label for="endereco">Endereço</label>
+            <input type="text" id="endereco" name="endereco">
+
+            <label for="data">Data de nascimento</label>
+            <input type="date" id="data" name="data">
+
+            <label for="assunto">Onde nos conheceu?</label>
+            <select id="assunto" name="assunto">
+              <option value="amigos">Amigos</option>
+              <option value="redes">Redes sociais</option>
+              <option value="busca">Sites de busca</option>
+              <option value="outros">Outros</option>
+            </select>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+
+            <input type="checkbox" id="novidades" name="novidades">
+            <label for="novidades">Desejo receber novidades?</label>
+
+            <button type="submit">ENVIAR</button>
+          </form>
+
+          <section id="confirmacao" aria-live="polite" hidden>
+            <h3>CONFIRMAÇÃO DOS DADOS</h3>
+            <p><strong>Nome:</strong> <span id="confNome"></span></p>
+            <p><strong>Email:</strong> <span id="confEmail"></span></p>
+            <p><strong>Telefone:</strong> <span id="confTelefone"></span></p>
+            <p><strong>Endereço:</strong> <span id="confEndereco"></span></p>
+            <p><strong>Data de nascimento:</strong> <span id="confData"></span></p>
+            <p><strong>Onde nos conheceu:</strong> <span id="confAssunto"></span></p>
+            <p><strong>Mensagem:</strong> <span id="confMensagem"></span></p>
+            <p><strong>Receber novidades:</strong> <span id="confNovidades"></span></p>
+            <button type="button" id="btnConfirmar">CONFIRMAR</button>
+          </section>
+        </section>
+      </article>
+    </main>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Portal Atualiza</p>
+    <ul>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">LinkedIn</a></li>
+    </ul>
+  </footer>
+
+  <script src="../scripts/enviarDadosForms.js"></script>
+</body>
+</html>
